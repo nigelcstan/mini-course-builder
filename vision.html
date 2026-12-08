@@ -24,6 +24,7 @@
       <a href="#cv-yolo">YOLO</a>
       <a href="#cv-edge">Edge or cloud</a>
       <a href="#cv-summary">Summary</a>
+      <a href="#cv-quiz">Quiz</a>
     </nav>
     <button id="theme-toggle" type="button" aria-pressed="false">Dark theme</button>
   </div>
@@ -366,6 +367,42 @@ yolo predict model=yolov8n.pt source=0 show=True</code></pre>
     <details><summary>Show answer</summary><p>In classic machine learning, people design the features to look for by hand. In deep learning, the neural network learns the features by itself from many examples.</p></details>
   </div>
   <div class="tip"><p><strong>Put it together:</strong> the Pi looks at the apple and decides good or bad. It tells an Arduino, which turns on an LED or moves a motor to sort the apple. That is a real mechatronic system.</p></div>
+</section>
+
+<section class="lesson quiz" id="cv-quiz">
+  <h2><span class="num">?</span>Quiz: Machine vision</h2>
+  <p>Three quick questions. Pick one answer for each, then press <em>Check answers</em>. You can try again as often as you like.</p>
+  <form class="quiz-form" novalidate>
+    <fieldset class="q" data-correct="b">
+      <legend>1. You want a robot to count how many apples are in a box. Which tool fits best?</legend>
+      <label><input type="radio" name="q1" value="a"> Classification: one label per picture</label>
+      <label><input type="radio" name="q1" value="b"> Object detection with YOLO: a box for every apple</label>
+      <label><input type="radio" name="q1" value="c"> A bigger battery</label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden>YOLO finds every apple separately and draws a box around each one, so you can count the boxes. Classification gives only one label for the whole picture.</p>
+    </fieldset>
+    <fieldset class="q" data-correct="a">
+      <legend>2. Why add a third class called "Nothing" in Teachable Machine?</legend>
+      <label><input type="radio" name="q2" value="a"> So the model learns what the empty background looks like.</label>
+      <label><input type="radio" name="q2" value="b"> To make training faster.</label>
+      <label><input type="radio" name="q2" value="c"> To make the camera brighter.</label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden>Without it, the model must pick "Good apple" or "Bad apple" even when no apple is there. A "Nothing" class gives it a correct answer for an empty scene.</p>
+    </fieldset>
+    <fieldset class="q" data-correct="c">
+      <legend>3. Running the model on the Raspberry Pi itself, instead of in the cloud, is called edge AI. Which is one benefit?</legend>
+      <label><input type="radio" name="q3" value="a"> It needs a faster internet connection.</label>
+      <label><input type="radio" name="q3" value="b"> The pictures must be sent far away to be checked.</label>
+      <label><input type="radio" name="q3" value="c"> It works offline and answers quickly.</label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden>Edge AI does the thinking on the spot, so there is no waiting for the internet, it works offline, and the pictures stay on the device.</p>
+    </fieldset>
+    <div class="quiz-actions">
+      <button type="submit" class="quiz-btn">Check answers</button>
+      <button type="reset" class="quiz-btn quiz-reset">Try again</button>
+    </div>
+    <p class="score" role="status" aria-live="polite"></p>
+  </form>
 </section>
 
 <nav class="pager" aria-label="Next part">

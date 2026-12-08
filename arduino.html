@@ -27,6 +27,7 @@
       <a href="#blink">Blink (loop)</a>
       <a href="#button">Button + LED</a>
       <a href="#summary">Summary</a>
+      <a href="#quiz">Quiz</a>
       <a href="#robot">Robot car</a>
     </nav>
     <button id="theme-toggle" type="button" aria-pressed="false">Dark theme</button>
@@ -346,6 +347,42 @@ void loop()
     <li>Program a switch to control an LED.</li>
   </ul>
   <p>Not all of these are easy the first time. Run the examples again and change one thing at a time.</p>
+</section>
+
+<section class="lesson quiz" id="quiz">
+  <h2><span class="num">?</span>Quiz: Arduino basics</h2>
+  <p>Three quick questions. Pick one answer for each, then press <em>Check answers</em>. You can try again as often as you like.</p>
+  <form class="quiz-form" novalidate>
+    <fieldset class="q" data-correct="b">
+      <legend>1. Which part of an Arduino program repeats forever?</legend>
+      <label><input type="radio" name="q1" value="a"> <code>setup()</code></label>
+      <label><input type="radio" name="q1" value="b"> <code>loop()</code></label>
+      <label><input type="radio" name="q1" value="c"> <code>const</code></label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden><code>loop()</code> runs again and again while the board has power. <code>setup()</code> runs only once, at the start.</p>
+    </fieldset>
+    <fieldset class="q" data-correct="c">
+      <legend>2. What does <code>pinMode(ledPin, OUTPUT);</code> do?</legend>
+      <label><input type="radio" name="q2" value="a"> It turns the LED on.</label>
+      <label><input type="radio" name="q2" value="b"> It reads the state of a button.</label>
+      <label><input type="radio" name="q2" value="c"> It tells the board that the LED pin will send signals out.</label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden><code>pinMode</code> sets a pin as an input or an output. Turning the LED on is the job of <code>digitalWrite</code>.</p>
+    </fieldset>
+    <fieldset class="q" data-correct="a">
+      <legend>3. In the active high button circuit, what does <code>digitalRead(buttonPin)</code> give while the button is pressed?</legend>
+      <label><input type="radio" name="q3" value="a"> <code>HIGH</code></label>
+      <label><input type="radio" name="q3" value="b"> <code>LOW</code></label>
+      <label><input type="radio" name="q3" value="c"> Nothing. It only works when the button is released.</label>
+      <p class="feedback" hidden></p>
+      <p class="why" hidden>In an active high circuit, pressing the button sends a HIGH signal to the board, so the LED turns on.</p>
+    </fieldset>
+    <div class="quiz-actions">
+      <button type="submit" class="quiz-btn">Check answers</button>
+      <button type="reset" class="quiz-btn quiz-reset">Try again</button>
+    </div>
+    <p class="score" role="status" aria-live="polite"></p>
+  </form>
 </section>
 
 <!-- extra -->

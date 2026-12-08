@@ -265,3 +265,18 @@ footer { border-top: 3px solid var(--green); padding: 1.5rem 0 3rem; color: var(
 .pager { margin: 2rem 0; }
 .pager a { display: inline-block; padding: 0.6rem 1.1rem; border: 2px solid var(--green); border-radius: 999px; color: var(--green-strong); font-weight: 700; text-decoration: none; }
 .pager a:hover, .pager a:focus-visible { background: var(--surface); }
+
+/* quizzes */
+.quiz-form fieldset.q { border: 1px solid var(--border); border-radius: 4px; margin: 1rem 0; padding: 0.75rem 1rem 1rem; }
+.quiz-form legend { font-weight: 700; padding: 0 0.4rem; }
+.quiz-form label { display: block; padding: 0.3rem 0; cursor: pointer; }
+.quiz-form input[type="radio"] { margin-right: 0.5rem; accent-color: var(--green-strong); }
+.quiz-form .feedback { font-weight: 700; margin: 0.5rem 0 0; }
+.quiz-form .why { margin: 0.25rem 0 0; color: var(--muted); }
+.quiz-form fieldset.right { border-color: var(--green-strong); border-width: 2px; }
+.quiz-form fieldset.right .feedback { color: var(--green-strong); }
+.quiz-form fieldset.wrong { border-style: dashed; border-width: 2px; }
+.quiz-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0.5rem; }
+.quiz-btn { border: 2px solid var(--green-strong); background: var(--green-strong); color: var(--on-strong); border-radius: 999px; padding: 0.45rem 1.2rem; font-weight: 700; cursor: pointer; }
+.quiz-btn.quiz-reset { background: var(--bg); color: var(--green-strong); }
+.quiz-form .score { font-weight: 700; min-height: 1.5em; }

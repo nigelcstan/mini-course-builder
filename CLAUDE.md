@@ -11,7 +11,7 @@
 - `arduino.html`: Part 1, Arduino lessons (one scrolling page).
 - `vision.html`: Part 2, machine vision lessons (one scrolling page).
 - `css/style.css`: styles and light/dark theme colours.
-- `js/main.js`: theme toggle and code copy buttons.
+- `js/main.js`: theme toggle, code copy buttons and quiz checking.
 - `images/`: pictures taken from the course slides.
 - `README.md`: project title.
 - `CLAUDE.md`: this file.
@@ -41,5 +41,5 @@ Three pages. `index.html` is a start page with two buttons. Each part is its own
 ### Phases
 
 1. **Course from the slides (done):** Parts 1 and 2 above, with light/dark theme, copy buttons and a look based on the E377 deck.
-2. **Quiz (later):** a short quiz at the end of each part.
+2. **Quiz (done):** a 3-question quiz at the end of each part, checked with JavaScript.
 3. **Simulator (later):** a small blinking-LED loop demo on the page.
