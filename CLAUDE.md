@@ -13,6 +13,7 @@
 - `css/style.css`: styles and light/dark theme colours.
 - `js/main.js`: theme toggle, code copy buttons and quiz checking.
 - `images/`: pictures taken from the course slides.
+- `slides/`: Part 2 slide deck, teacher and student handouts, and the lecture guide (Word and PowerPoint files, not used by the website).
 - `README.md`: project title.
 - `CLAUDE.md`: this file.
 
