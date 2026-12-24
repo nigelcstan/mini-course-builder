@@ -37,7 +37,7 @@ Update this section as files are added.
 Three pages. `index.html` is a start page with two buttons. Each part is its own page of numbered lessons that students scroll through, or jump around with the sticky top menu. A button at the bottom of each part leads to the other part. Every lesson follows the same pattern: a plain-language explanation, copyable code where it helps, and a "check yourself" box.
 
 - **Part 1, `arduino.html` (lessons 1-14):** the board, program structure, constants and variables, `pinMode`, `digitalWrite`, `digitalRead`, LED and button circuits in Tinkercad, and the first loop (blink). A short "parts for a robot car" extra follows.
-- **Part 2, `vision.html` (lessons 1-10):** computer vision, the Raspberry Pi camera loop, training a good vs bad apple model in Teachable Machine, running it on the Pi, YOLO, and edge AI.
+- **Part 2, `vision.html` (lessons 1-10):** machine vision, the Raspberry Pi camera loop, training a good vs bad apple model in Teachable Machine, running it on the Pi, YOLO, and edge AI.
 
 ### Phases
 

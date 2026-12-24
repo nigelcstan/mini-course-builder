@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Part 2: Teach a camera to see</title>
-  <meta name="description" content="Beginner-friendly computer vision: train a good apple vs bad apple model and run it on a Raspberry Pi.">
+  <meta name="description" content="Beginner-friendly machine vision: train a good apple vs bad apple model and run it on a Raspberry Pi.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -38,19 +38,21 @@
   <div class="goals">
     <h2>By the end you can</h2>
     <ul>
-      <li>Explain what computer vision, a model and YOLO are.</li>
-      <li>Train an image model in Teachable Machine and run it on a Raspberry Pi camera.</li>
+      <li>Explain what machine vision, a model and YOLO are.</li>
+      <li>Train an image model in Teachable Machine that tells the difference between a good and a bad sample.</li>
+      <li>Run the model on a Raspberry Pi 4 camera.</li>
+      <li>Distinguish the differences of object detection between edge computing and cloud computing.</li>
     </ul>
   </div>
 </header>
 
 <!-- 15 -->
 <section class="lesson" id="cv-what">
-  <h2><span class="num">1</span>What is computer vision?</h2>
-  <p><strong>Computer vision</strong> is a part of artificial intelligence (AI) that lets a computer understand pictures and video, the way you understand what your eyes see.</p>
+  <h2><span class="num">1</span>What is machine vision?</h2>
+  <p><strong>Machine vision</strong> is a part of artificial intelligence (AI) that lets a computer understand pictures and video, the way you understand what your eyes see.</p>
   <p>It is already used to find diseases in scans, recognise faces, spot defects on a factory line and help cars see the road. There are three common jobs:</p>
   <figure>
-    <img src="images/cv-tasks.svg" alt="Three computer vision jobs on apples: classification gives one label, detection draws boxes, segmentation colours each apple" width="950" height="285">
+    <img src="images/cv-tasks.svg" alt="Three machine vision jobs on apples: classification gives one label, detection draws boxes, segmentation colours each apple" width="950" height="285">
     <figcaption>Classification, detection and segmentation, shown on apples.</figcaption>
   </figure>
   <ul>
@@ -354,7 +356,7 @@ yolo predict model=yolov8n.pt source=0 show=True</code></pre>
 <section class="lesson" id="cv-summary">
   <h2><span class="num">10</span>Part 2 summary</h2>
   <ul>
-    <li>Computer vision lets computers understand pictures. Classification gives one label per picture. Detection finds objects and their position.</li>
+    <li>Machine vision lets computers understand pictures. Classification gives one label per picture. Detection finds objects and their position.</li>
     <li>Machine learning learns from examples. A <em>model</em> is the result.</li>
     <li>A camera program is a loop: grab a frame, process it, show or act on the result, repeat.</li>
     <li>With Teachable Machine you can train an image classifier in minutes and run it on a Raspberry Pi.</li>
