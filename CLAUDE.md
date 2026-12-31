@@ -14,6 +14,7 @@
 - `js/main.js`: theme toggle, code copy buttons and quiz checking.
 - `images/`: pictures taken from the course slides.
 - `slides/`: Part 2 slide deck, teacher and student handouts, and the lecture guide (Word and PowerPoint files, not used by the website).
+- `scorm/`: the PolitEMall (SCORM 1.2) package of the Part 2 lesson. `python3 scorm/build_scorm.py` makes the zip from `vision.html`; the website does not use these files.
 - `README.md`: project title.
 - `CLAUDE.md`: this file.
 
