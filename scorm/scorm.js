@@ -79,9 +79,9 @@
       set('cmi.core.score.max', 100);
       set('cmi.core.score.raw', pct);
     }
-    // "completed" means the student did the lesson and the quiz (used for attendance).
-    var status = api.LMSGetValue('cmi.core.lesson_status');
-    if (status !== 'passed' && status !== 'failed') set('cmi.core.lesson_status', 'completed');
+    // Any full attempt counts as "passed" so that PolitEMall marks the topic done and keeps the score.
+    // The score itself (0 to 100) is what shows the student's result in Grades.
+    set('cmi.core.lesson_status', 'passed');
     var committed = api.LMSCommit('');
     var err = api.LMSGetLastError();
     if (committed === 'false' || committed === false || (err && err !== '0')) {

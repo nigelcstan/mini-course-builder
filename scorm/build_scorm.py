@@ -27,6 +27,9 @@ assert 'scorm.js' in html
 
 files = {'lesson.html': html.encode('utf-8')}
 files['scorm.js'] = open(os.path.join(ROOT, 'scorm', 'scorm.js'), 'rb').read()
+files['metadata.xml'] = open(os.path.join(ROOT, 'scorm', 'metadata.xml'), 'rb').read()
+for xsd in sorted(os.listdir(os.path.join(ROOT, 'scorm', 'schemas'))):
+    files[xsd] = open(os.path.join(ROOT, 'scorm', 'schemas', xsd), 'rb').read()
 for rel in ['css/style.css', 'js/main.js'] + sorted(
         'images/' + n for n in os.listdir(os.path.join(ROOT, 'images'))
         if ('images/' + n) in html):

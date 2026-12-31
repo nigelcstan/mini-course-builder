@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns:pkgprop="http://www.scorm.com/xsd/ScormEnginePackageProperties"
+     xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.scorm.com/xsd/ScormEnginePackageProperties ScormEnginePackageProperties.xsd">
+  <general>
+    <title><langstring>E377 Part 2: Machine Vision with AI</langstring></title>
+    <catalogentry>
+      <catalog>Catalog</catalog>
+      <entry><langstring>1</langstring></entry>
+    </catalogentry>
+    <language>en</language>
+    <description><langstring>Machine vision e-learning with a 3-question quiz.</langstring></description>
+    <keyword><langstring>Machine vision</langstring></keyword>
+  </general>
+  <lifecycle>
+    <version><langstring>1</langstring></version>
+    <status>
+      <source><langstring xml:lang="x-none">LOMv1.0</langstring></source>
+      <value><langstring xml:lang="x-none">Final</langstring></value>
+    </status>
+  </lifecycle>
+  <metametadata>
+    <metadatascheme>ADL SCORM 1.2</metadatascheme>
+  </metametadata>
+  <technical>
+    <format>text/html</format>
+    <location>lesson.html</location>
+    <pkgprop:ScormEnginePackageProperties xmlns="http://www.scorm.com/ScormEnginePackageProperties">
+      <appearance>
+        <displayStage>
+          <desired><width>1000</width><height>700</height><fullscreen>no</fullscreen></desired>
+          <required><width>0</width><height>0</height><fullscreen>no</fullscreen></required>
+        </displayStage>
+      </appearance>
+      <behavior>
+        <alwaysFlowToFirstSco>yes</alwaysFlowToFirstSco>
+        <scoreOverridesStatus>no</scoreOverridesStatus>
+        <validateInteractionTypes>yes</validateInteractionTypes>
+      </behavior>
+    </pkgprop:ScormEnginePackageProperties>
+  </technical>
+</lom>
