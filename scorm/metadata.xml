@@ -4,7 +4,7 @@
      xmlns:pkgprop="http://www.scorm.com/xsd/ScormEnginePackageProperties"
      xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.scorm.com/xsd/ScormEnginePackageProperties ScormEnginePackageProperties.xsd">
   <general>
-    <title><langstring>E377 Part 2: Machine Vision with AI</langstring></title>
+    <title><langstring>E377 Machine Vision with AI</langstring></title>
     <catalogentry>
       <catalog>Catalog</catalog>
       <entry><langstring>1</langstring></entry>

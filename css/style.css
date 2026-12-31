@@ -280,3 +280,5 @@ footer { border-top: 3px solid var(--green); padding: 1.5rem 0 3rem; color: var(
 .quiz-btn { border: 2px solid var(--green-strong); background: var(--green-strong); color: var(--on-strong); border-radius: 999px; padding: 0.45rem 1.2rem; font-weight: 700; cursor: pointer; }
 .quiz-btn.quiz-reset { background: var(--bg); color: var(--green-strong); }
 .quiz-form .score { font-weight: 700; min-height: 1.5em; }
+
+.byline { margin: 0.25rem 0 0.75rem; font-size: 0.95rem; font-style: italic; color: var(--muted, inherit); }

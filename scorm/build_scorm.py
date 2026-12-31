@@ -1,7 +1,7 @@
-"""Builds the PolitEMall (SCORM 1.2) package for the Part 2 machine vision lesson.
+"""Builds the PolitEMall (SCORM 1.2) package for the machine vision lesson.
 
 Run from the project folder:   python3 scorm/build_scorm.py
-Output:                        scorm/E377_Part2_MachineVision_SCORM.zip
+Output:                        scorm/E377_MachineVision_SCORM.zip
 
 It copies vision.html and its files, takes out the links to the other pages
 (they would not work inside PolitEMall), adds scorm.js and writes the manifest.
@@ -10,7 +10,7 @@ The website itself is not changed.
 import os, re, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'scorm', 'E377_Part2_MachineVision_SCORM.zip')
+OUT = os.path.join(ROOT, 'scorm', 'E377_MachineVision_SCORM.zip')
 
 html = open(os.path.join(ROOT, 'vision.html'), encoding='utf-8').read()
 
